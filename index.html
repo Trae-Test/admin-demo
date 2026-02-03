@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Admin Panel</div>
+        <nav class="navbar">
+            <ul class="nav-menu">
+                <li class="menu-item menu-dashboard">
+                    <a href="#">Dashboard</a>
+                </li>
+                <li class="menu-item menu-users">
+                    <a href="#">Users</a>
+                    <ul class="submenu submenu-users">
+                        <li><a href="#">User List</a></li>
+                        <li><a href="#">Add User</a></li>
+                        <li><a href="#">User Roles</a></li>
+                        <li><a href="#">Permissions</a></li>
+                    </ul>
+                </li>
+                <li class="menu-item menu-settings">
+                    <a href="#">Settings</a>
+                    <ul class="submenu submenu-settings">
+                        <li><a href="#">General</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Notifications</a></li>
+                    </ul>
+                </li>
+                <li class="menu-item menu-reports">
+                    <a href="#">Reports</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h1>Welcome to Admin Dashboard</h1>
+        <p>Hover over the "Users" menu item in the navigation bar to see the dropdown menu.</p>
+        
+        <div class="info-card">
+            <h2>Test Instructions</h2>
+            <ul>
+                <li>The navigation bar contains a menu item with class <code>.menu-users</code></li>
+                <li>When you hover over it, a dropdown menu with class <code>.submenu-users</code> will appear</li>
+                <li>The dropdown contains: User List, Add User, User Roles, and Permissions</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Admin Dashboard. All rights reserved.</p>
+    </footer>
+</body>
+</html>
